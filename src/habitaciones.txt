@@ -1,0 +1,5 @@
+numeroHabitacion:numeroOcupantes:precioPersona
+101:2:35
+201:1:25
+301:3:55
+202:2:50
